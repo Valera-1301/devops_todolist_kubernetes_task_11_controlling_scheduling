@@ -16,7 +16,6 @@ chmod +x bootstrap.sh
 ```bash
 kubectl get nodes --show-labels
 kubectl describe nodes | grep -A2 Taints
-```
 
 Expected:
 - Two worker nodes have label `app=mysql` and taint `app=mysql:NoSchedule`.
