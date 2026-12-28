@@ -9,7 +9,6 @@
 ```bash
 chmod +x bootstrap.sh
 ./bootstrap.sh
-```
 
 ## Validate Node Labels and Taints
 

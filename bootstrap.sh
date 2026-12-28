@@ -8,7 +8,11 @@ kind create cluster --config cluster.yml --name todoapp-cluster
 echo "Labeling worker nodes..."
 kubectl label node todoapp-cluster-worker app=mysql --overwrite
 kubectl label node todoapp-cluster-worker2 app=mysql --overwrite
-kubectl label node todoapp-cluster-worker3 app=todoapp --overwrite
+kubectl label node todoapp-cluster-worker3 app=mysql --overwrite
+
+kubectl label node todoapp-cluster-worker4 app=todoapp --overwrite
+kubectl label node todoapp-cluster-worker5 app=todoapp --overwrite
+kubectl label node todoapp-cluster-worker6 app=todoapp --overwrite
 
 echo "Tainting mysql nodes..."
 kubectl taint nodes -l app=mysql app=mysql:NoSchedule --overwrite
